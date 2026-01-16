@@ -16,7 +16,7 @@ Currently improving my C# skills through Microsoft Learn and adding new features
 
 ## Featured projects
 - C# CRUD Web API (ASP.NET Core): [dotnet-crud-api](https://github.com/cyribeiro/dotnet-crud-api)
-- Java Console App: [java-task-manager](https://github.com/cyribeiro/java-task-manager)
+- Java Console App: [java-it-ticket-logger](https://github.com/cyribeiro/java-task-manager)
 - Portfolio and project links: [cynthia-portfolio](https://github.com/cyribeiro/cynthia-portfolio)
 
 ## Links
